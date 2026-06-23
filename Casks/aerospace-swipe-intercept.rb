@@ -27,6 +27,10 @@ cask "aerospace-swipe-intercept" do
         <true/>
         <key>KeepAlive</key>
         <true/>
+        <key>StandardErrorPath</key>
+        <string>#{Dir.home}/Library/Logs/aerospace-swipe-intercept.log</string>
+        <key>StandardOutPath</key>
+        <string>#{Dir.home}/Library/Logs/aerospace-swipe-intercept.log</string>
       </dict>
       </plist>
     XML
@@ -53,5 +57,9 @@ cask "aerospace-swipe-intercept" do
     toggle the Accessibility permission off and back on in System Settings.
     The new binary has a different code signature and macOS will block it until
     you re-authorize.
+
+    Logs are written to ~/Library/Logs/aerospace-swipe-intercept.log (no sudo).
+    For verbose per-event tracing, toggle debug mode at runtime:
+      killall -USR1 aerospace-swipe-intercept
   EOS
 end
