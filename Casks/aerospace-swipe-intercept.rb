@@ -1,6 +1,6 @@
 cask "aerospace-swipe-intercept" do
-  version "1.0.1"
-  sha256 "562044ea7de1cc0fc9bf87c33f82970107cdfbfd2483a377b60a6ed6c6c56d89"
+  version "1.0.2"
+  sha256 "6e7f5a5801d1853eafaf4e437d7bf52a9642369cfc821fd3a8a66c1654781257"
 
   url "https://github.com/samcolmanetti/aerospace-swipe-intercept/releases/download/v#{version}/AerospaceSwipeIntercept-v#{version}.zip"
   name "AerospaceSwipeIntercept"
